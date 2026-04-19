@@ -798,7 +798,7 @@ function RecommendedItemCard({ item, colorMap }: { item: RecommendedItemData; co
                 コーデ例を見る
               </a>
               <a
-                href={`https://zozo.jp/search/?sex=women&p_keyv=${encodeURIComponent(item.zozoKeyword)}`}
+                href={`https://zozo.jp/search/?sex=women&keyword=${encodeURIComponent(item.zozoKeyword)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1 text-[10px] font-semibold bg-neutral-100 text-neutral-600 hover:bg-neutral-200 transition-colors px-2.5 py-1.5 rounded-lg"
@@ -836,7 +836,7 @@ function RecommendedItemCard({ item, colorMap }: { item: RecommendedItemData; co
                 </div>
                 <div className="flex flex-col gap-1 flex-shrink-0">
                   <a
-                    href={`https://zozo.jp/search/?sex=women&p_keyv=${encodeURIComponent(b.searchKeyword)}`}
+                    href={`https://zozo.jp/search/?sex=women&keyword=${encodeURIComponent(b.searchKeyword)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-1 text-[9px] font-bold bg-neutral-800 text-white hover:bg-neutral-700 transition-colors px-2 py-1.5 rounded-lg whitespace-nowrap"
